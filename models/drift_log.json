@@ -1,0 +1,502 @@
+[
+  {
+    "ts": "2026-04-06T07:44:18.323746",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.4% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:18.386628",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.4% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:18.465505",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.4% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:18.529026",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.4% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:18.636690",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.6% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:18.657142",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:18.765469",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:18.820726",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.002916",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.024691",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 68.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.205537",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.350482",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.474736",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.719281",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.761760",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:19.894521",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:20.170658",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:20.261419",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:20.493922",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:20.787330",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:20.810746",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 69.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:20.918737",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:20.953434",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.058843",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.292180",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.428489",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.496885",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.546749",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.646015",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.665583",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 70.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:21.791866",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:22.011843",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:22.116204",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:22.368916",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:22.492323",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:22.509255",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:22.667785",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:22.875003",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:23.075713",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:23.142856",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:23.244439",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:23.567844",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:23.657044",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:24.031570",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:24.218376",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:24.252178",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:24.349946",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:24.638411",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:24.695901",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:24.956770",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 71.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.217451",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.510491",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.703942",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.1% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.753170",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.3% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.848586",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.871188",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.5% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.971105",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:25.994400",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.7% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:26.074910",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:26.118665",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:26.207284",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:26.229521",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:26.353408",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:26.517402",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 72.9% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:29.269852",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:29.532754",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:32.427473",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.2% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:32.647559",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.2% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:32.771046",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.2% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:33.030580",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.2% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:33.504476",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.4% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:37.473044",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.6% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:46.451511",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:51.001021",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:52.550197",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:53.459725",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:44:56.947189",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.2% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:02.992852",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.2% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:03.685546",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.2% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:04.063282",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:11.866095",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:12.433970",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:21.145268",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:21.746692",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.6% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:22.561568",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.6% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:22.844030",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.4% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:24.984491",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.6% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:25.224197",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:26.177222",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:26.436485",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:33.628764",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:34.008400",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:34.633984",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:34.974431",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:35.239845",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:35.533077",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.6% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:36.973310",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:36.999625",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:37.138129",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 74.0% (< 90.0%)"
+  },
+  {
+    "ts": "2026-04-06T07:45:37.373047",
+    "type": "WARNING",
+    "msg": "Accuracy dropped to 73.8% (< 90.0%)"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "job_id": "retrain_1774677624",
+    "status": "failed",
+    "started_at": "2026-03-28T06:00:24.700653",
+    "finished_at": "2026-03-28T06:00:29.751744",
+    "duration_s": 5.1,
+    "before_acc": 0.0,
+    "after_acc": 0.0,
+    "stdout": "",
+    "stderr": "usage: train.py [-h] [--data-dir DATA_DIR] [--samples SAMPLES]\ntrain.py: error: unrecognized arguments: --fast\n"
+  },
+  {
+    "ts": "2026-03-28T06:00:29.756091",
+    "before_acc": 0.0,
+    "after_acc": 0.0,
+    "duration_s": 5.1
+  },
+  {
+    "job_id": "retrain_1774683352",
+    "status": "failed",
+    "started_at": "2026-03-28T07:35:52.747150",
+    "finished_at": "2026-03-28T07:35:56.998954",
+    "duration_s": 4.3,
+    "before_acc": 0.0,
+    "after_acc": 0.0,
+    "stdout": "",
+    "stderr": "usage: train.py [-h] [--data-dir DATA_DIR] [--samples SAMPLES]\ntrain.py: error: unrecognized arguments: --fast\n"
+  },
+  {
+    "ts": "2026-03-28T07:35:56.999956",
+    "before_acc": 0.0,
+    "after_acc": 0.0,
+    "duration_s": 4.3
+  },
+  {
+    "job_id": "retrain_1774683403",
+    "status": "failed",
+    "started_at": "2026-03-28T07:36:43.113222",
+    "finished_at": "2026-03-28T07:36:45.763348",
+    "duration_s": 2.7,
+    "before_acc": 0.0,
+    "after_acc": 0.0,
+    "stdout": "",
+    "stderr": "usage: train.py [-h] [--data-dir DATA_DIR] [--samples SAMPLES]\ntrain.py: error: unrecognized arguments: --fast\n"
+  }
+]
